@@ -5,6 +5,7 @@ sources:
     tables:
       - name: listings 
         config:
+          event_time: crawl_date
           external_location: >
             read_parquet(
               's3://{{ env_var("BUCKET_NAME") }}/data/compacted/**/*.parquet',

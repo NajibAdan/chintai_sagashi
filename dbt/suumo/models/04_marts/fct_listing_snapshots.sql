@@ -26,6 +26,7 @@ deduplicated as (
 
 select
     listing_id,
+    crawl_ts,
     crawl_date,
 
     listing_id || '_' || cast(crawl_date as varchar)

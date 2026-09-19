@@ -5,7 +5,7 @@
 with source as (
 
     select *
-    from {{ source('suumo_raw', 'listings') }}
+    from {{ref('base_suumo_listings') }}
 
 ),
 

@@ -17,18 +17,6 @@ with snapshots as (
 
     from {{ ref('fct_listing_snapshots') }}
 
-    {% if is_incremental() %}
-
-    where crawl_date > (
-        select coalesce(
-            max(crawl_date),
-            date '1900-01-01'
-        )
-        from {{ this }}
-    )
-
-    {% endif %}
-
 ),
 
 unnested as (
