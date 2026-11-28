@@ -19,7 +19,7 @@ LOCATIONS = settings.CRAWL_LOCATIONS
 LOG_DIR = Path("logs")
 LOG_DIR.mkdir(exist_ok=True)
 
-LOG_FILE = LOG_DIR / f"suumo_crawler_{datetime.datetime.now()}.log"
+LOG_FILE = LOG_DIR / f"crawler/suumo_crawler_{datetime.datetime.now()}.log"
 
 logging.basicConfig(
     level=logging.INFO,
